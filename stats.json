@@ -1,0 +1,48 @@
+{
+ "repo": "18000-police-crime-apis-for-agents-by-agentpopulation",
+ "title": "Police and crime API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 18471,
+ "unique_urls": 18471,
+ "services": 2584,
+ "formats": {
+  "json": 17670,
+  "xml": 391,
+  "geojson": 104,
+  "csv": 306
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 10138,
+  "Government & Open Data": 6159,
+  "Transport & Mobility": 762,
+  "Hazards": 268,
+  "Environment": 240,
+  "Statistics & Economy": 239,
+  "Health": 225,
+  "Hydrology & Oceans": 192,
+  "Energy": 78,
+  "Weather & Climate": 75,
+  "Finance": 34,
+  "Aviation": 28,
+  "Maritime": 23,
+  "Science": 10
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `police, crime, crimes, incident, incidents`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Police_and_crime_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 18471
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
